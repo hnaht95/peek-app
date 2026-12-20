@@ -3,10 +3,10 @@
     <channel>
         <title>Peek</title>
         <item>
-            <title>1.10.26</title>
-            <pubDate>Fri, 20 Nov 2026 18:57:03 +0700</pubDate>
-            <sparkle:version>82</sparkle:version>
-            <sparkle:shortVersionString>1.10.26</sparkle:shortVersionString>
+            <title>1.10.27</title>
+            <pubDate>Sun, 20 Dec 2026 15:13:03 +0700</pubDate>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>1.10.27</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
 :root { color-scheme: light dark; }
@@ -34,22 +34,22 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>What's new in 1.10.26</h2>
+<h2>What's new in 1.10.27</h2>
 <h3>Added</h3>
-<ul><li>Swipe left or right with two fingers on the trackpad to move to the next or previous tab. With a mouse, hold Shift and scroll.</li><li>Double-click a note to start editing it right away.</li></ul>
+<ul><li>VoiceOver labels and keyboard control for sliders, switches and pickers.</li><li>Peek now follows the Reduce Motion setting in macOS.</li></ul>
 <h3>Fixed</h3>
-<ul><li>Hovering a holiday card no longer fades the end of its title, since there is no remove button there.</li><li>Long water reminder messages now fade out before the pen button instead of being cut off.</li></ul>
+<ul><li>Memory no longer keeps growing while music plays.</li><li>Peek no longer uses the processor in the background after you close Settings.</li><li>Your Mac can go to sleep on its own again while Peek is running. Only Keep awake holds it now.</li><li>Notes added on another Mac are no longer removed when you turn iCloud sync back on.</li><li>Water reminder settings now sync properly between your Macs, and a new Mac no longer overwrites reminder times from the others.</li><li>If a data file is damaged, Peek keeps a copy instead of replacing it with an empty one.</li><li>The panel closes by itself after you press a volume or brightness key, and no longer changes tab while you are typing.</li><li>Time left before a reminder is shown in hours and minutes, so 90 minutes is no longer rounded to 2 hours.</li><li>A low battery alert that arrives while the panel is open is shown once you close it.</li><li>Water reminder hours that run past midnight can be adjusted without switching the reminders off.</li><li>Birthday dates are read correctly as you type, and a date that does not exist is marked in red.</li><li>With Music and Spotify both open, pausing one no longer hides what is playing in the other.</li><li>The progress bar is now right for live streams and for videos played faster or slower.</li><li>Switching the language also updates holiday names, charging time and Shazam messages.</li></ul>
 <h3>Improved</h3>
-<ul><li>The volume and output device row stays open between visits if you left it open.</li><li>Day numbers in the calendar now use the same regular typeface as the rest of the panel.</li><li>Days outside the current month are dimmer, so the month you are looking at stands out.</li></ul>
-<h2>Có gì mới ở 1.10.26</h2>
+<ul><li>Dropping large files on the shelf no longer freezes the island, and you are told if a copy fails.</li><li>Copying cells from spreadsheets now saves their text to the clipboard history.</li><li>Holidays are shown for past years too.</li><li>License and trial status refresh on their own, without reopening Peek.</li></ul>
+<h2>Có gì mới ở 1.10.27</h2>
 <h3>Đã thêm</h3>
-<ul><li>Vuốt ngang hai ngón trên trackpad để sang tab bên cạnh. Dùng chuột thì giữ Shift rồi lăn bánh xe.</li><li>Nhấn đúp vào ghi chú để sửa ngay.</li></ul>
+<ul><li>Nhãn VoiceOver và thao tác bằng bàn phím cho thanh trượt, nút bật tắt và ô chọn.</li><li>Peek theo cài đặt Giảm chuyển động của macOS.</li></ul>
 <h3>Đã sửa</h3>
-<ul><li>Rê chuột vào thẻ ngày lễ không còn làm mờ đuôi tên, vì ở đó không có nút xoá.</li><li>Câu nhắc uống nước dài giờ mờ dần trước nút bút thay vì bị cắt cụt.</li></ul>
+<ul><li>Bộ nhớ không còn tăng dần trong lúc nghe nhạc.</li><li>Đóng cửa sổ Cài đặt xong, Peek không còn chạy ngầm tốn CPU.</li><li>Máy Mac lại tự ngủ được khi Peek đang mở. Chỉ khi bật Giữ máy thức thì máy mới thức.</li><li>Bật lại đồng bộ iCloud không còn làm mất ghi chú đã thêm ở máy Mac khác.</li><li>Cài đặt nhắc uống nước đồng bộ đúng giữa các máy Mac, và máy mới không còn ghi đè giờ nhắc của các máy kia.</li><li>Tệp dữ liệu bị hỏng thì Peek giữ lại một bản, không thay bằng tệp trống.</li><li>Bảng tự đóng lại sau khi bấm phím âm lượng hoặc độ sáng, và không tự chuyển tab khi bạn đang gõ.</li><li>Thời gian còn lại của lời nhắc hiện cả giờ và phút, nên 90 phút không còn bị làm tròn thành 2 giờ.</li><li>Cảnh báo pin yếu tới lúc bảng đang mở sẽ hiện sau khi bạn đóng bảng.</li><li>Khung giờ nhắc uống nước kéo qua nửa đêm chỉnh được mà không làm lời nhắc ngừng hẳn.</li><li>Ngày sinh nhật được hiểu đúng khi gõ, ngày không có thật thì báo viền đỏ.</li><li>Mở cả Music và Spotify, tạm dừng app này không còn che mất bài đang phát ở app kia.</li><li>Thanh tiến trình hiện đúng với luồng trực tiếp và video phát nhanh hoặc chậm.</li><li>Đổi ngôn ngữ thì tên ngày lễ, thời gian sạc và thông báo của Shazam cũng đổi theo.</li></ul>
 <h3>Cải thiện</h3>
-<ul><li>Hàng âm lượng và thiết bị phát giữ nguyên trạng thái mở cho lần sau nếu bạn để nó mở.</li><li>Số ngày trên lịch dùng phông thường, cùng phông với phần còn lại của bảng.</li><li>Các ngày không thuộc tháng đang xem mờ hơn, tháng đang xem nổi rõ hơn.</li></ul>
+<ul><li>Thả tệp lớn vào kệ không còn làm island đứng hình, chép lỗi thì có báo.</li><li>Chép ô từ bảng tính giờ được lưu phần chữ vào lịch sử clipboard.</li><li>Lịch hiện ngày lễ của cả những năm trước.</li><li>Trạng thái bản quyền và dùng thử tự cập nhật, không cần mở lại Peek.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/peek-app/releases/download/v1.10.26/Peek-1.10.26.zip" length="5475255" type="application/octet-stream" sparkle:edSignature="QSPQVoizWQY61escXfgVWBxLMnWTRN6BaurpRAS4tnB6UwsW4ycC1NshWFwYF/FGCQ0bR5rIYMffXTbl7JZpAg=="/>
+            <enclosure url="https://github.com/hnaht95/peek-app/releases/download/v1.10.27/Peek-1.10.27.zip" length="5617915" type="application/octet-stream" sparkle:edSignature="ciz3jVjQOhGjdcIEtK7AuJZcTMRcP+0biW2XxujRXnx6cwxhKMr33tec4n/fxYFifkJPG0c+mSVo2t2dmFz7Bw=="/>
         </item>
     </channel>
 </rss>
